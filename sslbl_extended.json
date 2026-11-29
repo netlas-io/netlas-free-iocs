@@ -1,5 +1,49 @@
 [
     {
+        "sha1": "4a8b95cc5144c38487a37d4b2ffda383f827319c",
+        "threat": "FunStealer C&C",
+        "listing_date": "2026-11-29 07:49:23",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "7f90abd1eda829989c3ac509306166079bbdb275",
+        "threat": "FunStealer C&C",
+        "listing_date": "2026-11-29 07:49:23",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "f221acb084cec20c94119bf8b7b972bad941e810",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-11-29 07:44:10",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "ed6e4229fd18fcea7efde8465e6fd531b717d992",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-11-29 07:43:52",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
         "sha1": "611441266f8dfe1b47f0f7e6aa504617e1f4d981",
         "threat": "Vidar C&C",
         "listing_date": "2026-11-28 07:28:04",
