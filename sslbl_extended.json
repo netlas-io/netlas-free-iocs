@@ -1,5 +1,49 @@
 [
     {
+        "sha1": "3ddd99102c1aa0081caf976ce2aa4bbfdab22ae8",
+        "threat": "XoriumStealer C&C",
+        "listing_date": "2026-11-30 06:41:22",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "022cb66ceb0defb1ec512772a91c0edf13dbc86e",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-11-29 19:22:14",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "9e864ca319012abb77cf84fb2cb184311751d1fa",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-11-29 19:19:09",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "080010c727ab794204a109fee8271e2c28603d07",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-11-29 19:18:31",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
         "sha1": "4a8b95cc5144c38487a37d4b2ffda383f827319c",
         "threat": "FunStealer C&C",
         "listing_date": "2026-11-29 07:49:23",
