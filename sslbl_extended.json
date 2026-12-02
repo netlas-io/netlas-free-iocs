@@ -1,5 +1,148 @@
 [
     {
+        "sha1": "50651a66977ae38a8f2c99440d2d80d11f691eb4",
+        "threat": "PureRAT C&C",
+        "listing_date": "2026-12-02 10:33:06",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "91ad53a1fa3f5f3674d227a2382ed24520a45d77",
+        "threat": "OffLoader C&C",
+        "listing_date": "2026-12-02 10:11:08",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "b69639ec4943d897868ffb54de86160c1fa377b7",
+        "threat": "OffLoader C&C",
+        "listing_date": "2026-12-02 10:09:18",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "dc03397fd94a8b619a3297c24d09e36a61c9a266",
+        "threat": "OffLoader C&C",
+        "listing_date": "2026-12-02 10:09:01",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "6a4421d713c58ee439166ae243844b7ab5c62009",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-12-02 09:53:36",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "0ca3ce2e131ac00c51fa2c6baa1ec7d39f261fca",
+        "threat": "ACRStealer C&C",
+        "listing_date": "2026-12-02 09:51:55",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "369bad3530d39a8d4d29c247b283c715c74f9880",
+        "threat": "Malware C&C",
+        "listing_date": "2026-12-01 18:10:48",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "7d920fe9a838b8a685fce3387e07c06e9b7a984f",
+        "threat": "OffLoader C&C",
+        "listing_date": "2026-12-01 17:35:16",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "2776fd3d3761874ff8c940ba30cd7b8edf5c21ec",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-12-01 17:34:40",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "afb39225c7c0666a2b1664b5932fc51928be94a1",
+        "threat": "PureRAT C&C",
+        "listing_date": "2026-12-01 17:34:08",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "c3bd92fdc79a5737a9731ab6a22cfaa8cfa73f44",
+        "threat": "PureLogsStealer C&C",
+        "listing_date": "2026-12-01 17:32:10",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "72d41920b5287185eb91130e7eaad5e221195bee",
+        "threat": "Vidar C&C",
+        "listing_date": "2026-12-01 17:31:36",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
+        "sha1": "9762eaa3eedae997f754154b0ae24fd582d7905a",
+        "threat": "PureLogsStealer C&C",
+        "listing_date": "2026-12-01 17:28:01",
+        "cn": "",
+        "dn": "",
+        "fseen": "",
+        "lseen": "",
+        "status": "",
+        "samples": []
+    },
+    {
         "sha1": "3ddd99102c1aa0081caf976ce2aa4bbfdab22ae8",
         "threat": "XoriumStealer C&C",
         "listing_date": "2026-11-30 06:41:22",
