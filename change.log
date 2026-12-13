@@ -4696,3 +4696,7 @@ All 10 retries failed. Saving downloaded data...
 [2026-12-12 15:15:39]	Found 73,314 targets to download.
 [2026-12-12 15:31:05]	A total of 73,314 targets have been downloaded
 [2026-12-12 15:31:07]	Comparison: Nothing to update
+[2026-12-13 13:58:13]	Using Abuse.ch SSL Certificate Blacklist CSV dated 2026-12-02 10:33:06
+[2026-12-13 14:02:02]	Found 73,200 targets to download.
+[2026-12-13 14:12:19]	A total of 73,200 targets have been downloaded
+[2026-12-13 14:12:22]	Comparison: Database updated successfully. 174 entries added, 472 entries updated.
